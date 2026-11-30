@@ -8,6 +8,8 @@ Given a string `s`, find the length of the  **longest**   **substring**  without
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -46,9 +48,9 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 ## Solution
 
 **Language:** Python  
-**Runtime:** 184 ms (beats 82.37%)  
-**Memory:** 19.8 MB (beats 73.34%)  
-**Submitted:** 2026-10-27T14:31:48.665Z  
+**Runtime:** 189 ms (beats 79.45%)  
+**Memory:** 19.9 MB (beats 32.56%)  
+**Submitted:** 2026-11-30T14:48:38.710Z  
 
 ```py
 class Solution:
