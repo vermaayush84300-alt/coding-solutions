@@ -14,6 +14,8 @@ An input string is valid if:
 
  
 
+Original
+C++
  **Example 1:** 
 
  **Input:**  s = "()"
@@ -54,9 +56,9 @@ An input string is valid if:
 ## Solution
 
 **Language:** C++  
-**Runtime:** 3 ms (beats 9.23%)  
-**Memory:** 9 MB (beats 37.03%)  
-**Submitted:** 2026-09-09T17:33:22.185Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 8.8 MB (beats 49.67%)  
+**Submitted:** 2026-12-02T17:31:11.886Z  
 
 ```cpp
 class Solution {
