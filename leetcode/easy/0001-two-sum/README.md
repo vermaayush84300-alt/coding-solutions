@@ -60,9 +60,9 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 ## Solution
 
 **Language:** C++  
-**Runtime:** 86 ms (beats 7.67%)  
-**Memory:** 14.1 MB (beats 87.35%)  
-**Submitted:** 2026-12-03T18:30:09.922Z  
+**Runtime:** 86 ms (beats 7.62%)  
+**Memory:** 14.1 MB (beats 73.89%)  
+**Submitted:** 2026-12-05T17:48:16.625Z  
 
 ```cpp
 class Solution {
