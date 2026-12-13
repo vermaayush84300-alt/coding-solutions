@@ -67,7 +67,7 @@ Bob
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T11:33:31.108Z  
+**Submitted:** 2026-12-13T11:32:15.718Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,12 +80,11 @@ int main() {
    while(t--){
        int p, q;
        cin>>p>>q;
-       int turn = (p+q)/2;
-       if(turn%2==0){
-           cout<<"Alice"<<endl;
+       if(p!=q){
+           cout<<"Bob"<<endl;
        }
        else{
-           cout<<"Bob"<<endl;
+           cout<<"Alice"<<endl;
        }
    }
 }
