@@ -8,12 +8,11 @@ int main() {
    while(t--){
        int p, q;
        cin>>p>>q;
-       int turn = (p+q)/2;
-       if(turn%2==0){
-           cout<<"Alice"<<endl;
+       if(p!=q){
+           cout<<"Bob"<<endl;
        }
        else{
-           cout<<"Bob"<<endl;
+           cout<<"Alice"<<endl;
        }
    }
 }
