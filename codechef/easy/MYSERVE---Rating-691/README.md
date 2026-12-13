@@ -67,7 +67,7 @@ Bob
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T11:31:09.515Z  
+**Submitted:** 2026-12-13T11:31:28.236Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
