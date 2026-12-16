@@ -4,7 +4,7 @@
 
 ## Problem
 
-You are given two  **non-empty**  linked lists representing two non-negative integers. The digits are stored in  **reverse order**, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list.
+You are given two **non-empty** linked lists representing two non-negative integers. The digits are stored in **reverse order**, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list.
 
 You may assume the two numbers do not contain any leading zero, except the number 0 itself.
 
@@ -39,16 +39,16 @@ Output: [8,9,9,9,0,0,0,1]
 
  **Constraints:** 
 
-- The number of nodes in each linked list is in the range [1, 100].
-- 0 <= Node.val <= 9
+- The number of nodes in each linked list is in the range `[1, 100]`.
+- `0 <= Node.val <= 9`
 - It is guaranteed that the list represents a number that does not have leading zeros.
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 3 ms (beats 42.86%)  
-**Memory:** 77.2 MB (beats 32.18%)  
-**Submitted:** 2026-11-26T17:28:20.030Z  
+**Runtime:** 2 ms (beats 70.87%)  
+**Memory:** 77.1 MB (beats 54.17%)  
+**Submitted:** 2026-12-16T13:21:24.191Z  
 
 ```cpp
 /**
