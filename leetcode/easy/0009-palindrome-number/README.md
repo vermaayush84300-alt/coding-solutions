@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an integer `x`, return `true` if `x` is a  **palindrome**, and `false` otherwise.
+Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.
 
  
 
@@ -41,18 +41,18 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 
  **Constraints:** 
 
-- -231 <= x <= 231 - 1
+- `-231 <= x <= 231 - 1`
 
  
 
- **Follow up:**  Could you solve it without converting the integer to a string?
+ **Follow up:** Could you solve it without converting the integer to a string?
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 4 ms (beats 71.09%)  
-**Memory:** 8.7 MB (beats 19.85%)  
-**Submitted:** 2026-11-27T17:17:19.417Z  
+**Runtime:** 9 ms (beats 35.28%)  
+**Memory:** 8.4 MB (beats 79.99%)  
+**Submitted:** 2026-12-18T15:30:23.877Z  
 
 ```cpp
 class Solution {
