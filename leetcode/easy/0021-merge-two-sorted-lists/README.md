@@ -6,9 +6,9 @@
 
 You are given the heads of two sorted linked lists `list1` and `list2`.
 
-Merge the two lists into one  **sorted**  list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
+Merge the two lists into one **sorted** list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
 
-Return  *the head of the merged linked list*.
+Return *the head of the merged linked list*.
 
  
 
@@ -40,16 +40,16 @@ Output: [0]
 
  **Constraints:** 
 
-- The number of nodes in both lists is in the range [0, 50].
-- -100 <= Node.val <= 100
-- Both list1 and list2 are sorted in non-decreasing order.
+- The number of nodes in both lists is in the range `[0, 50]`.
+- `-100 <= Node.val <= 100`
+- Both `list1` and `list2` are sorted in **non-decreasing** order.
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.5 MB (beats 21.77%)  
-**Submitted:** 2026-12-11T18:00:13.713Z  
+**Memory:** 19.3 MB (beats 78.58%)  
+**Submitted:** 2026-12-19T13:17:08.484Z  
 
 ```cpp
 /**
