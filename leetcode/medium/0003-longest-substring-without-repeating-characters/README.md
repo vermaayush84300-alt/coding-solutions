@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given a string `s`, find the length of the  **longest**   **substring**  without duplicate characters.
+Given a string `s`, find the length of the **longest** **substring** without duplicate characters.
 
  
 
@@ -42,15 +42,15 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 
  **Constraints:** 
 
-- 0 <= s.length <= 105
-- s consists of English letters, digits, symbols and spaces.
+- `0 <= s.length <= 105`
+- `s` consists of English letters, digits, symbols and spaces.
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 189 ms (beats 79.45%)  
-**Memory:** 19.9 MB (beats 32.56%)  
-**Submitted:** 2026-11-30T14:48:38.710Z  
+**Runtime:** 176 ms (beats 89.85%)  
+**Memory:** 20 MB (beats 9.14%)  
+**Submitted:** 2026-12-20T16:28:13.641Z  
 
 ```py
 class Solution:
