@@ -48,15 +48,15 @@ Explanation: The only possible triplet sums up to 0.
 
  **Constraints:** 
 
-- 3 <= nums.length <= 3000
-- -105 <= nums[i] <= 105
+- `3 <= nums.length <= 3000`
+- `-105 <= nums[i] <= 105`
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 45 ms (beats 78.30%)  
-**Memory:** 29 MB (beats 82.25%)  
-**Submitted:** 2026-11-28T18:00:10.883Z  
+**Runtime:** 44 ms (beats 86.09%)  
+**Memory:** 29.2 MB (beats 25.15%)  
+**Submitted:** 2026-12-22T17:55:54.490Z  
 
 ```cpp
 class Solution {
