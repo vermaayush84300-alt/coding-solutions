@@ -8,6 +8,8 @@ Given two strings `needle` and `haystack`, return the index of the first occurre
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -31,15 +33,15 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 
  **Constraints:** 
 
-- 1 <= haystack.length, needle.length <= 104
-- haystack and needle consist of only lowercase English characters.
+- `1 <= haystack.length, needle.length <= 104`
+- `haystack` and `needle` consist of only lowercase English characters.
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9.2 MB (beats 45.31%)  
-**Submitted:** 2026-09-14T17:27:21.634Z  
+**Memory:** 9.2 MB (beats 30.55%)  
+**Submitted:** 2026-12-31T13:57:15.412Z  
 
 ```cpp
 class Solution {
